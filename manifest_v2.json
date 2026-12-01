@@ -1,0 +1,119 @@
+{
+  "item": {
+    "id": "com.skillman.study",
+    "restype": "quick_app",
+    "name": "方寸学堂",
+    "description": "方寸之间，学无止境。\n\n这是一款面向小学、初中和高中学生的手环学习工具。用安卓同步器或 AstroBox 选好资料，导入手环后，等车时背两张知识卡、睡前重做一道错题，几分钟就能完成复习。\n\n舒适界面｜暖白配套界面，手环卡片清晰好读\n\n资料书架｜小学、初中、高中｜九大学科\n\n✅ 支持按年级和学科筛选，涵盖语文、数学、英语、物理、化学等学科\n✅ 支持预览知识点、按章节全选，也能只挑想复习的几张卡片\n✅ 支持通过安卓同步器或 AstroBox 批量推送，在手环上确认接收\n✅ 支持查看手环可用空间和已用空间，管理已下载资料  \n\n手环学习｜记背、练题、专注，各有入口\n\n✅ 已导入的资料支持离线学习，出门在外也能随手复习\n✅ 知识卡支持先回想、再翻答案，并标记「记住了」或「还不熟」\n✅ 选择题作答后可查看正确答案，错题可以集中重练\n✅ 支持收藏容易忘的知识点，方便下次翻看\n✅ 支持专注计时、暂停和继续，也提供学习计划与日记功能  \n\n复习与统计｜学了多少、下次复习什么，都能查\n\n✅ 支持将手环学习记录回传到安卓同步器或 AstroBox\n✅ 根据记背自评生成待复习清单，可查看未来 7 天的复习安排\n✅ 支持查看近 7 天和近 28 天的记背张数、选择题首答正确率和专注时长\n✅ 提供艾宾浩斯遗忘曲线示意图，直观了解为什么要隔几天再复习",
+    "preview": [
+      "media/分组_1.webp",
+      "media/01-首页.png",
+      "media/02-书架.png",
+      "media/03-阅读.png",
+      "media/04-学习计划.png",
+      "media/05-专注.png",
+      "media/06-复习.png",
+      "media/07-学习日记.png",
+      "media/08-日记输入.png",
+      "media/09-学习统计.png",
+      "media/10-同步资料.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/分组_1.webp",
+    "author": [
+      {
+        "name": "SkillMan",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "同步器下载链接",
+      "url": "https://pan.quark.cn/s/43709114b5cb",
+      "icon": "download-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(红米56).rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(红米56).rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(红米56).rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米环10米环11).rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米环10米环11).rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米环9Pro米环10Pro).rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米环10米环11).rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米环10米环11).rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米环9).rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米环9Pro米环10Pro).rpk",
+      "versionCode": 1
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米表S345).rpk",
+      "versionCode": 1
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米表S345).rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米表S345).rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米表S345).rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米表S345).rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/方寸学堂1.0.0(米表S345).rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
